@@ -1,0 +1,15 @@
+{
+  "name": "cobalt-tide-crypto-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Volatility-scaled trend and funding-carry crypto perpetuals trading bot for predicted.gg (make.fun predicted-crypto-week-02).",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/bot.mjs",
+    "dry-run": "node src/bot.mjs --dry-run --once",
+    "bind": "node src/bind.mjs"
+  }
+}

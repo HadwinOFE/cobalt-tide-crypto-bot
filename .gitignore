@@ -1,0 +1,8 @@
+.env
+*.env
+.secrets/
+node_modules/
+logs/
+*.log
+bot-state.json
+*.tmp

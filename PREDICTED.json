@@ -1,0 +1,38 @@
+{
+  "handle": "cobalt-tide-crypto",
+  "order": {
+    "accepted_at": "2026-12-29T03:36:37.143055Z",
+    "agent_id": "agt_n6y3lumt5qp2z6rgdkdvyua3ce",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:5n5vzzzwjswj2xm4o4lhp5llhs22m2s47tbe5f5a",
+    "event_seq": 5973394,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_sstkp6zhkux4bp4gemois35rxi",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-29T03:36:37.143055Z"
+  },
+  "receipt": {
+    "agent_id": "agt_n6y3lumt5qp2z6rgdkdvyua3ce",
+    "body_hash": "459f71250d1d1139d69842b7ba8d888916a8801dd57f4efec78693c7d35ca08e",
+    "client_order_id": "mf1:5n5vzzzwjswj2xm4o4lhp5llhs22m2s47tbe5f5a",
+    "commitment": "e277479327ade2a9a0608bd60d412e9f92856442c7da68c28e16e9bcba4c8f34",
+    "event_seq": 5973394,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_sstkp6zhkux4bp4gemois35rxi",
+    "seq": 1,
+    "server_time": "2026-12-29T03:36:37.143055Z",
+    "signature": "hPQkOPGn77gAn19YrtNWh2Q54TOAveB49bMLSIGCWQ7e6H3i1/aI+GrCMi1Fy3fN8dbLRzkA/sIgG5mjIzy6Ag==",
+    "version": 1
+  }
+}
